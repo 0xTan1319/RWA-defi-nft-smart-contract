@@ -1,7 +1,7 @@
-# RWA Defi smart contract - Solidity
+# RWA Tokenization smart contract - DNFT
 
 ### Introduction
-Real-World-Asset (RWA) DeFi Protocol for Real-Estate Auctions and Mortgage Lending.  
+Real-World-Asset (RWA) Tokenization for Real-Estate Auctions and Mortgage Lending.  
 
 Core Functions:
 - Allows lenders worldwide to earn yields, by supplying and lending their mortgage capital to the residents of a city/jurisdiction.
